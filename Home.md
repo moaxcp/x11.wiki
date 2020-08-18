@@ -41,9 +41,9 @@ Contains an expression for the size of the list.
 
 # XType
 
-The field type or list type. Can be of primatives, enums, or XObjects.
+The field type or list type. Can be a primative, enum, or XObject.
 
-JavaUnits for fields are created from its resolved XType. XType provides the type info while the field provides the name within the object.
+JavaUnits for fields and lists are created from a resolved XType for the field or list. XType provides the type info while the field provides the name within the object.
 
 # XResult
 
