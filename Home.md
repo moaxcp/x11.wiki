@@ -25,7 +25,7 @@ Field and list units provide methods to create JavaProperty or JavaListProperty.
 
 # XUnitField
 
-A field within an XObject. The type refers to an XType.
+A field within an XObject. The type refers to an XType which can be resolved using an XResult.
 
 ## Optional maskEnumType
 
