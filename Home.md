@@ -19,7 +19,9 @@ A unit of the protocol. This can be
 * padding
 * alignment
 
-All XUnits can be converted to a JavaUnit.
+All XUnits can be converted to a JavaUnit. Each XUnit has a similar JavaUnit.
+
+Field and list units provide methods to create JavaProperty or JavaListProperty.
 
 # XUnitField
 
@@ -51,9 +53,20 @@ Contains all of the imports, xids, xidunions, structs, unions, enums, events, er
 
 # JavaType
 
+Similat to XObject in that it contains a List of JavaUnits which define how the object is read and written. Contains method to generate a javapoet TypeSpec. The resulting TypeSpec is used to generate the class file. It contains member variables and the read and write methods to read and write the java object.
+
 # JavaUnit
 
-Provides methods to create a JavaProperty from a field or a JavaListProperty from a list.
+Provides read and write CodeBlocks for creating the read and write methods of the JavaType. Can be a
+
+* JavaPad
+* JavaPadAlign
+* JavaProperty
+* JavaPropertyList
+
+# JavaProperty
+
+JavaProperty classes provide additional methods that return FieldSpec for the TypeSpec built in JavaType.
 
 
 
