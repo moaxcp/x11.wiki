@@ -68,5 +68,31 @@ Provides read and write CodeBlocks for creating the read and write methods of th
 
 JavaProperty classes provide additional methods that return FieldSpec for the TypeSpec built in JavaType.
 
+## JavaListProperty
 
+Contains a Expression describing the length of the list.
 
+# Expressions
+
+Can be a
+
+* value
+* fieldref
+* paramref
+* sumof expression
+* op expression
+* unop expression
+
+# value
+
+A literal value
+
+# fieldref
+
+A reference to a field within the object.
+
+# paramref
+
+Has a name and type.
+
+Add a parameter to the read and write methods.
