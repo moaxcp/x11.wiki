@@ -79,9 +79,10 @@ Can be a
 * value
 * fieldref
 * paramref
-* sumof expression
 * op expression
 * unop expression
+* popcount
+* sumof expression
 
 # value
 
@@ -96,3 +97,23 @@ A reference to a field within the object.
 Has a name and type.
 
 Add a parameter to the read and write methods.
+
+# op
+
+A binary operation which is performed on a list of expressions. Operations include +, -, ×, /, &. The list of expressions can include other op expressions.
+
+# unop
+
+A urnary operator. ~ is the only unup used.
+
+# popcount
+
+Còunts the 1 bits of another field.
+
+# sumof
+
+Sum of another list. Sumof contains an expression. If the other list contains objects a fieldref will describe which field. popcount may also be used.
+
+* listelement
+* fieldref
+* popcount
