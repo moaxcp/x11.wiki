@@ -64,9 +64,23 @@ Provides read and write CodeBlocks for creating the read and write methods of th
 * JavaProperty
 * JavaPropertyList
 
+writeOnly
+readCode
+writeCode
+
 # JavaProperty
 
 JavaProperty classes provide additional methods that return FieldSpec for the TypeSpec built in JavaType.
+
+fieldSpec
+isField
+isStatic //means output only
+isParameter
+methods // extra methods
+declareAndReadCode
+builderSetCode
+builderMethods
+
 
 ## JavaListProperty
 
